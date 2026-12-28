@@ -1,0 +1,24 @@
+# MPLAB X IDE build artifacts
+**/build/
+**/dist/
+**/debug/
+
+# MPLAB X IDE local/private files
+**/nbproject/private/
+**/nbproject/Makefile-local-*.mk
+**/nbproject/Package-*.bash
+**/*.user
+
+# Proteus backups, workspaces, and temporary files
+**/Project Backups/
+**/*.workspace
+**/*.pdsbak
+**/*.DBK
+**/Last Loaded *.pdsprj
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
